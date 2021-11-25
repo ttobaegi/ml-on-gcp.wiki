@@ -1,0 +1,6 @@
+-   Frame ML problems
+-   Architect ML solutions
+-   Prepare and process data
+-   Develop ML models
+-   Automate & orchestrate ML pipelines
+-   Monitor, optimize, and maintain ML solutions
